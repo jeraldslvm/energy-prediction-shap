@@ -16,6 +16,7 @@ env/
 Thumbs.db
 
 # Local data / generated outputs
+path_to_dataset
 *.sqlite
 *.db
 *.sqlite3
