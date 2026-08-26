@@ -1,0 +1,28 @@
+# Python bytecode / environment
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Jupyter / editor
+.ipynb_checkpoints/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local data / generated outputs
+*.sqlite
+*.db
+*.sqlite3
+
+# Common analysis output folders
+results/
+figures/
+
+# Logs
+*.log
